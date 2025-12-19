@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Frogies Arcade - Lite</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Frogies Arcade — Lite</h1>
+      <p class="tag">Fast links to popular games. We do not host games — only link to official platforms.</p>
+    </header>
+
+    <main class="container">
+      <div class="controls">
+        <input id="search" placeholder="Search games..." aria-label="Search games" />
+      </div>
+
+      <section id="grid" class="grid">
+        <!-- cards populated dynamically from games.json or localStorage -->
+      </section>
+
+      <!-- admin toggle -->
+      <div style="margin-top:16px;text-align:center">
+        <button id="admin-toggle" class="btn ghost">Admin</button>
+      </div>
+
+      <!-- admin panel (client-side only) -->
+      <aside id="admin-panel" class="admin-panel hidden">
+        <h3>Catalog Admin (local only)</h3>
+        <form id="admin-form">
+          <input name="id" placeholder="id (unique)" required />
+          <input name="title" placeholder="Title" required />
+          <input name="thumb" placeholder="Thumb path (assets/...)" />
+          <input name="web" placeholder="Web URL" />
+          <input name="nowgg" placeholder="now.gg URL" />
+          <input name="app" placeholder="App deep link" />
+          <input name="android" placeholder="Android store URL" />
+          <input name="ios" placeholder="iOS store URL" />
+          <textarea name="description" placeholder="Short description"></textarea>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit">Add / Update</button>
+            <button id="export-json" class="btn ghost" type="button">Export JSON</button>
+            <button id="import-json" class="btn ghost" type="button">Import JSON</button>
+            <button id="clear-local" class="btn ghost" type="button">Clear Local</button>
+          </div>
+        </form>
+        <small style="color:var(--muted);display:block;margin-top:8px">Changes are stored in your browser (localStorage). Use Export to save a copy.</small>
+      </aside>
+    </main>
+
+    <footer class="foot">This site links to official game pages only — it does not host games.</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
