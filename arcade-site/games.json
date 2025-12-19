@@ -1,0 +1,24 @@
+[
+  {
+    "id": "roblox",
+    "title": "Roblox",
+    "description": "Play user-made experiences and mini-games on the Roblox platform.",
+    "thumb": "assets/roblox.png",
+    "web": "https://www.roblox.com/",
+    "nowgg": "https://now.gg/play/roblox",
+    "app": "roblox://",
+    "android": "https://play.google.com/store/apps/details?id=com.roblox.client",
+    "ios": "https://apps.apple.com/app/roblox/id431946152"
+  },
+  {
+    "id": "freefire",
+    "title": "Free Fire",
+    "description": "Free Fire is a fast-paced battle royale for mobile.",
+    "thumb": "assets/freefire.png",
+    "web": "https://www.freefiremobile.com/",
+    "nowgg": "https://now.gg/play/freefire",
+    "app": "freefire://",
+    "android": "https://play.google.com/store/apps/details?id=com.dts.freefireth",
+    "ios": "https://apps.apple.com/app/free-fire/id1300146617"
+  }
+]
